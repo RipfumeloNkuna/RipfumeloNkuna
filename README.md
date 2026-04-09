@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Ripfumelo Nkuna 👋
 
-<!--
-**RipfumeloNkuna/RipfumeloNkuna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I am a Computer Science student passionate about building real-world software solutions, especially in community safety, data systems, and digital platforms.
 
-Here are some ideas to get you started:
+## Skills
+- Java, Python, SQL
+- Web Development (HTML, CSS, JavaScript)
+- Database Management
+- Problem Solving
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- Campus Crime Reporting System
+- Smart Community Crime Platform
+- Student Registration System
+
+## Goals
+- Become a Software Developer
+- Work on impactful systems in security and smart technology
+- Gain industry experience through internships
+
+## Contact
+Email: ripfumelonkkuna5@gmail.com
