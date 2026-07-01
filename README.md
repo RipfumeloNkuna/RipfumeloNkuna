@@ -20,4 +20,4 @@ I am a Computer Science student passionate about building real-world software so
 - Gain industry experience through internships
 
 ## Contact
-Email: ripfumelonkkuna5@gmail.com
+Email: ripfumelonkuna5@gmail.com
